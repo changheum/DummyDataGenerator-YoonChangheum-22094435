@@ -238,7 +238,7 @@ Order status 허용값: `RESERVED`, `REJECTED`, `PRODUCING`, `CONFIRMED`, `RELEA
 | Phase | 상태 |
 |-------|------|
 | Phase 1: 도메인 모델 | ✅ 완료 |
-| Phase 2: Generator | ⬜ 대기 |
+| Phase 2: Generator | ✅ 완료 |
 | Phase 3: File Writer | ⬜ 대기 |
 | Phase 4: 통합 | ⬜ 대기 |
 
